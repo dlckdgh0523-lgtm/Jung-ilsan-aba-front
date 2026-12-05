@@ -2682,7 +2682,7 @@ window.SITE_DATA = {
       id: 4,
       eyebrow: "1:1 INTERVENTION",
       title: "전문가와 아이,\n그 사이의 신뢰",
-      subtitle: "BCBA 자격을 갖춘 원장이 직접 관찰하고 설계하는 개별중재 프로그램.",
+      subtitle: "BCBA-D 자격을 갖춘 원장이 직접 관찰하고 설계하는 개별중재 프로그램.",
       image: (window.ASSETS["corridor"]),
       buttonText: "치료사 소개",
       buttonLink: "therapists",
@@ -2713,11 +2713,11 @@ window.SITE_DATA = {
 
   directorProfile: {
     name: "정지은",
-    role: "원장 · BCBA",
+    role: "원장 · BCBA-D",
     sub: "QABA 지속교육기관 승인 프로바이더 인증",
     photo: "",
     certifications: [
-      { code: "BCBA",     desc: "Board Certified Behavior Analyst · 국제공인행동분석가" },
+      { code: "BCBA-D",   desc: "Board Certified Behavior Analyst-Doctoral · 박사급 국제공인행동분석가" },
       { code: "QABA\u00ae", desc: "Qualified Applied Behavior Analysis Credentialing Board · 지속교육기관 승인 프로바이더" },
       { code: "QBA",      desc: "Qualified Behavior Analyst · 국제공인행동분석가" },
       { code: "KBA",      desc: "한국행동분석가 자격취득" },
@@ -3268,7 +3268,7 @@ function AdminApp({ onLogout }) {
             <div className="cms__avatar">정</div>
             <div>
               <strong>정지은</strong>
-              <span>원장 · BCBA</span>
+              <span>원장 · BCBA-D</span>
             </div>
           </div>
           <button className="btn btn-ghost btn-sm cms__logout" onClick={onLogout}>
@@ -4503,7 +4503,7 @@ function DirectorAdminView({ profile }) {
 
         <div className="cms-field-row">
           <FieldText label="성함" value={d.name} onChange={(v)=>update("name", v)} />
-          <FieldText label="역할" value={d.role} onChange={(v)=>update("role", v)} placeholder="예) 원장 · BCBA"/>
+          <FieldText label="역할" value={d.role} onChange={(v)=>update("role", v)} placeholder="예) 원장 · BCBA-D"/>
         </div>
         <FieldText label="부제 (서브 타이틀)" value={d.sub} onChange={(v)=>update("sub", v)} />
 

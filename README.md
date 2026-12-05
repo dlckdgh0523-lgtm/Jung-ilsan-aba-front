@@ -51,7 +51,7 @@ The center's voice is **warm, sincere, and deeply parent-facing** — never clin
 |---|---|---|
 | **Primary language** | Korean (`ko-KR`). English appears only in the brand name lockup and small support text. | "정지은 일산 ABA" / "CHUNG ji eun applied behavior analysis" |
 | **Voice** | First-person plural for the center ("저희가 함께…"). Second-person honorific (`-요`, `-습니다`) for the family. Avoid `-다` declarative. | "아이의 가능성을 함께 키워갑니다." |
-| **Address** | Always honorific. Parents addressed as **부모님**, child as **아이**. The lead therapist is **원장님** / **정지은 BCBA**. | "부모님께서 가장 잘 아십니다." |
+| **Address** | Always honorific. Parents addressed as **부모님**, child as **아이**. The lead therapist is **원장님** / **정지은 BCBA-D**. | "부모님께서 가장 잘 아십니다." |
 | **Tone** | Calm, certain, hopeful. Never breathless. Never "혁신적인" / "최고의" / superlative-stacking. | "차근차근, 아이의 속도로." |
 | **Casing (English)** | Sentence case for nav and buttons. ALL-CAPS reserved for the eyebrow micro-label (e.g. `ABOUT US`). | `Our Programs`, not `OUR PROGRAMS` |
 | **Punctuation** | Korean full-width punctuation (`，` is wrong — use `,` Latin). Em dash `—` for emphasis. Avoid exclamation marks in body copy. | "ABA는 — 작은 변화부터 시작합니다." |

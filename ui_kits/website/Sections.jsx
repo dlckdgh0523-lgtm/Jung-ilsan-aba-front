@@ -285,7 +285,7 @@ function TherapistsSection({ therapists, asPage }) {
           <div className="section-head">
             <span className="eyebrow">OUR THERAPISTS</span>
             <h2 className="display-2">한 아이를 위한,<br/>한 사람의 전문성</h2>
-            <p>BCBA 자격을 갖춘 원장과, 풍부한 임상 경험의 치료사들이 함께합니다.</p>
+            <p>BCBA-D 자격을 갖춘 원장과, 풍부한 임상 경험의 치료사들이 함께합니다.</p>
           </div>
         )}
         <div className="therapists__list">

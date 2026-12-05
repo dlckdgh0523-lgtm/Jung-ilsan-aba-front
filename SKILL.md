@@ -23,6 +23,6 @@ If the user invokes this skill without any other guidance, ask them what they wa
 2. The page background is warm cream `#FBF8F3`, not white. Pure white is for cards on top.
 3. **Pretendard only.** No serifs, no Inter, no Roboto. Latin and Korean live in the same family.
 4. **No emoji. No unicode icon glyphs. No AI cartoons.** Iconography is Lucide @ 1.75 stroke or copied SVGs from `assets/`.
-5. Korean copy is always honorific (`-요` / `-습니다`). Address parents as **부모님**, child as **아이**, lead as **원장님** or **정지은 BCBA**.
+5. Korean copy is always honorific (`-요` / `-습니다`). Address parents as **부모님**, child as **아이**, lead as **원장님** or **정지은 BCBA-D**.
 6. Motion uses `cubic-bezier(0.22, 1, 0.36, 1)` (`--ease-out-soft`). Springs only for tiny icon nudges. No full-element bounces.
 7. KakaoTalk consultation button is yellow `#FEE500`, pill-shaped, fixed bottom-right.

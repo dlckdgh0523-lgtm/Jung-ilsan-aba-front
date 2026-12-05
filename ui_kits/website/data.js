@@ -77,7 +77,7 @@ window.SITE_DATA = {
       id: 4,
       eyebrow: "1:1 INTERVENTION",
       title: "전문가와 아이,\n그 사이의 신뢰",
-      subtitle: "BCBA 자격을 갖춘 원장이 직접 관찰하고 설계하는 개별중재 프로그램.",
+      subtitle: "BCBA-D 자격을 갖춘 원장이 직접 관찰하고 설계하는 개별중재 프로그램.",
       image: "../../assets/photo-corridor.jpg",
       buttonText: "치료사 소개",
       buttonLink: "therapists",
@@ -108,11 +108,11 @@ window.SITE_DATA = {
 
   directorProfile: {
     name: "정지은",
-    role: "원장 · BCBA",
+    role: "원장 · BCBA-D",
     sub: "QABA 지속교육기관 승인 프로바이더 인증",
     photo: "",
     certifications: [
-      { code: "BCBA",     desc: "Board Certified Behavior Analyst · 국제공인행동분석가" },
+      { code: "BCBA-D",   desc: "Board Certified Behavior Analyst-Doctoral · 박사급 국제공인행동분석가" },
       { code: "QABA\u00ae", desc: "Qualified Applied Behavior Analysis Credentialing Board · 지속교육기관 승인 프로바이더" },
       { code: "QBA",      desc: "Qualified Behavior Analyst · 국제공인행동분석가" },
       { code: "KBA",      desc: "한국행동분석가 자격취득" },

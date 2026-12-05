@@ -109,7 +109,7 @@ function AdminApp({ onLogout }) {
             <div className="cms__avatar">정</div>
             <div>
               <strong>정지은</strong>
-              <span>원장 · BCBA</span>
+              <span>원장 · BCBA-D</span>
             </div>
           </div>
           <button className="btn btn-ghost btn-sm cms__logout" onClick={onLogout}>
@@ -529,7 +529,7 @@ function DirectorAdminView({ profile }) {
 
         <div className="cms-field-row">
           <FieldText label="성함" value={d.name} onChange={(v)=>update("name", v)} />
-          <FieldText label="역할" value={d.role} onChange={(v)=>update("role", v)} placeholder="예) 원장 · BCBA"/>
+          <FieldText label="역할" value={d.role} onChange={(v)=>update("role", v)} placeholder="예) 원장 · BCBA-D"/>
         </div>
         <FieldText label="부제 (서브 타이틀)" value={d.sub} onChange={(v)=>update("sub", v)} />
 

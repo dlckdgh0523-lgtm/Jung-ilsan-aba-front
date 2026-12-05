@@ -193,11 +193,11 @@ Response: {
 ```json
 {
   "name": "정지은",
-  "role": "원장 · BCBA",
+  "role": "원장 · BCBA-D",
   "sub":  "QABA 지속교육기관 승인 프로바이더 인증",
   "photoUrl": "https://cdn.../director.jpg",
   "certifications": [
-    { "code": "BCBA",   "desc": "Board Certified Behavior Analyst · 국제공인행동분석가" },
+    { "code": "BCBA-D", "desc": "Board Certified Behavior Analyst-Doctoral · 박사급 국제공인행동분석가" },
     { "code": "QABA®", "desc": "Qualified Applied Behavior Analysis Credentialing Board" }
   ],
   "education":      ["백석대학교 대학원 응용행동분석 박사수료", "..."],

@@ -75,7 +75,7 @@ function App() {
             <PageHeader
               eyebrow="OUR THERAPISTS"
               title={"치료사 소개"}
-              sub="BCBA 자격을 갖춘 원장과, 풍부한 임상 경험의 치료사들이 함께합니다."
+              sub="BCBA-D 자격을 갖춘 원장과, 풍부한 임상 경험의 치료사들이 함께합니다."
             />
             <TherapistsSection therapists={data.therapists} asPage />
           </>
